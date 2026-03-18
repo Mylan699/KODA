@@ -1,0 +1,4 @@
+project_id = "zeqaddjavhxlrftqmzus"
+
+[functions.task-due-notifications]
+verify_jwt = false
